@@ -120,8 +120,28 @@
   /* ───────── FILM PLAYER ───────── */
   var film = $('#filmVideo'), filmToggle = $('#filmToggle'), filmMini = $('#filmMini');
   var filmProgress = $('#filmProgress'), filmBar = $('#filmProgress i'), filmTime = $('#filmTime');
+  var filmSound = $('#filmSound'), filmSoundLabel = $('#filmSoundLabel');
   if (film) {
     var filmShell = film.parentElement;
+    var soundOn = false;
+    var applySound = function () {
+      film.muted = !soundOn;
+      if (filmSound) {
+        filmSound.classList.toggle('is-on', soundOn);
+        filmSound.setAttribute('aria-pressed', soundOn ? 'true' : 'false');
+        filmSound.title = soundOn ? '关闭声音' : '开启声音';
+        if (filmSoundLabel) filmSoundLabel.textContent = soundOn ? '声音已开' : '开启声音';
+      }
+    };
+    if (filmSound) {
+      filmSound.addEventListener('click', function (e) {
+        e.stopPropagation();
+        soundOn = !soundOn;
+        applySound();
+        if (soundOn && film.paused) film.play().catch(function () {});
+      });
+    }
+    applySound();
     var fmtTime = function (s) { s = Math.max(0, s || 0); return Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0'); };
     var syncFilm = function () {
       filmShell.classList.toggle('is-playing', !film.paused);
