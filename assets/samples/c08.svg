@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000">
+  <rect width="1500" height="1000" fill="#ffffff"/>
+  
+  <!-- 4行3列网格，元素尺寸 240x240，水平间距 60，垂直间距 60 -->
+  <!-- 网格总宽：3*240 + 2*60 = 840，起点 x = (1500-840)/2 = 330 -->
+  <!-- 网格总高：4*240 + 3*60 = 1140，超出画布，改为3行 -->
+  <!-- 3行3列：总高 3*240 + 2*60 = 840，起点 y = (1000-840)/2 = 80 -->
+  
+  <!-- 第1行 y=80 -->
+  <!-- 第1列 x=330 -->
+  <g>
+    <!-- 杯子：圆柱形杯身 + 右侧半圆把手 -->
+    <rect x="390" y="130" width="120" height="140" fill="#2b3a67"/>
+    <path d="M510 170 A45 45 0 0 1 510 260" fill="none" stroke="#2b3a67" stroke-width="22"/>
+    <ellipse cx="450" cy="130" rx="60" ry="14" fill="#3d5294"/>
+  </g>
+  
+  <!-- 第2列 x=630 -->
+  <g>
+    <rect x="690" y="130" width="120" height="140" fill="#2b3a67"/>
+    <path d="M810 170 A45 45 0 0 1 810 260" fill="none" stroke="#2b3a67" stroke-width="22"/>
+    <ellipse cx="750" cy="130" rx="60" ry="14" fill="#3d5294"/>
+  </g>
+  
+  <!-- 第3列 x=930 -->
+  <g>
+    <rect x="990" y="130" width="120" height="140" fill="#2b3a67"/>
+    <path d="M1110 170 A45 45 0 0 1 1110 260" fill="none" stroke="#2b3a67" stroke-width="22"/>
+    <ellipse cx="1050" cy="130" rx="60" ry="14" fill="#3d5294"/>
+  </g>
+  
+  <!-- 第2行 y=380 -->
+  <!-- 第1列 -->
+  <g>
+    <rect x="390" y="430" width="120" height="140" fill="#2b3a67"/>
+    <path d="M510 470 A45 45 0 0 1 510 560" fill="none" stroke="#2b3a67" stroke-width="22"/>
+    <ellipse cx="450" cy="430" rx="60" ry="14" fill="#3d5294"/>
+  </g>
+  
+  <!-- 第2列 -->
+  <g>
+    <rect x="690" y="430" width="120" height="140" fill="#2b3a67"/>
+    <path d="M810 470 A45 45 0 0 1 810 560" fill="none" stroke="#2b3a67" stroke-width="22"/>
+    <ellipse cx="750" cy="430" rx="60" ry="14" fill="#3d5294"/>
+  </g>
+  
+  <!-- 第3列 -->
+  <g>
+    <rect x="990" y="430" width="120" height="140" fill="#2b3a67"/>
+    <path d="M1110 470 A45 45 0 0 1 1110 560" fill="none" stroke="#2b3a67" stroke-width="22"/>
+    <ellipse cx="1050" cy="430" rx="60" ry="14" fill="#3d5294"/>
+  </g>
+  
+  <!-- 第3行 y=680 -->
+  <!-- 第1列 -->
+  <g>
+    <rect x="390" y="730" width="120" height="140" fill="#2b3a67"/>
+    <path d="M510 770 A45 45 0 0 1 510 860" fill="none" stroke="#2b3a67" stroke-width="22"/>
+    <ellipse cx="450" cy="730" rx="60" ry="14" fill="#3d5294"/>
+  </g>
+  
+  <!-- 第2列 -->
+  <g>
+    <rect x="690" y="730" width="120" height="140" fill="#2b3a67"/>
+    <path d="M810 770 A45 45 0 0 1 810 860" fill="none" stroke="#2b3a67" stroke-width="22"/>
+    <ellipse cx="750" cy="730" rx="60" ry="14" fill="#3d5294"/>
+  </g>
+  
+  <!-- 第3列 -->
+  <g>
+    <rect x="990" y="730" width="120" height="140" fill="#2b3a67"/>
+    <path d="M1110 770 A45 45 0 0 1 1110 860" fill="none" stroke="#2b3a67" stroke-width="22"/>
+    <ellipse cx="1050" cy="730" rx="60" ry="14" fill="#3d5294"/>
+  </g>
+</svg>

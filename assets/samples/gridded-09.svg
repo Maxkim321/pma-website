@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000">
+  <rect width="1500" height="1000" fill="#ffffff"/>
+  <!-- 3 rows x 3 cols grid, cell 240x180, gap 60, total 840x660, origin (330,170) -->
+  <g>
+    <!-- row 1 -->
+    <!-- col 1 -->
+    <g transform="translate(330,170)">
+      <ellipse cx="140" cy="90" rx="90" ry="55" fill="#2c6e9b"/>
+      <polygon points="50,90 0,45 0,135" fill="#1f4f70"/>
+      <polygon points="140,35 105,0 175,0" fill="#1f4f70"/>
+    </g>
+    <!-- col 2 -->
+    <g transform="translate(630,170)">
+      <ellipse cx="140" cy="90" rx="90" ry="55" fill="#2c6e9b"/>
+      <polygon points="50,90 0,45 0,135" fill="#1f4f70"/>
+      <polygon points="140,35 105,0 175,0" fill="#1f4f70"/>
+    </g>
+    <!-- col 3 -->
+    <g transform="translate(930,170)">
+      <ellipse cx="140" cy="90" rx="90" ry="55" fill="#2c6e9b"/>
+      <polygon points="50,90 0,45 0,135" fill="#1f4f70"/>
+      <polygon points="140,35 105,0 175,0" fill="#1f4f70"/>
+    </g>
+    <!-- row 2 -->
+    <!-- col 1 -->
+    <g transform="translate(330,410)">
+      <ellipse cx="140" cy="90" rx="90" ry="55" fill="#2c6e9b"/>
+      <polygon points="50,90 0,45 0,135" fill="#1f4f70"/>
+      <polygon points="140,35 105,0 175,0" fill="#1f4f70"/>
+    </g>
+    <!-- col 2 -->
+    <g transform="translate(630,410)">
+      <ellipse cx="140" cy="90" rx="90" ry="55" fill="#2c6e9b"/>
+      <polygon points="50,90 0,45 0,135" fill="#1f4f70"/>
+      <polygon points="140,35 105,0 175,0" fill="#1f4f70"/>
+    </g>
+    <!-- col 3 -->
+    <g transform="translate(930,410)">
+      <ellipse cx="140" cy="90" rx="90" ry="55" fill="#2c6e9b"/>
+      <polygon points="50,90 0,45 0,135" fill="#1f4f70"/>
+      <polygon points="140,35 105,0 175,0" fill="#1f4f70"/>
+    </g>
+    <!-- row 3 -->
+    <!-- col 1 -->
+    <g transform="translate(330,650)">
+      <ellipse cx="140" cy="90" rx="90" ry="55" fill="#2c6e9b"/>
+      <polygon points="50,90 0,45 0,135" fill="#1f4f70"/>
+      <polygon points="140,35 105,0 175,0" fill="#1f4f70"/>
+    </g>
+    <!-- col 2 -->
+    <g transform="translate(630,650)">
+      <ellipse cx="140" cy="90" rx="90" ry="55" fill="#2c6e9b"/>
+      <polygon points="50,90 0,45 0,135" fill="#1f4f70"/>
+      <polygon points="140,35 105,0 175,0" fill="#1f4f70"/>
+    </g>
+    <!-- col 3 -->
+    <g transform="translate(930,650)">
+      <ellipse cx="140" cy="90" rx="90" ry="55" fill="#2c6e9b"/>
+      <polygon points="50,90 0,45 0,135" fill="#1f4f70"/>
+      <polygon points="140,35 105,0 175,0" fill="#1f4f70"/>
+    </g>
+  </g>
+</svg>

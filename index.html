@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PMA · 程序性记忆体 — 把一个风格，变成可以执行的东西</title>
+<meta name="description" content="PMA（Procedural Memory Agent，程序性记忆体）：把几张风格样例编译成可被程序检查的规范。不训练模型，不改权重。53 个件，三类载体，3631 个预注册实验格。">
+<meta name="color-scheme" content="dark">
+<meta property="og:title" content="PMA · 程序性记忆体">
+<meta property="og:description" content="把一个风格，变成可以执行的东西。53 个件 · 55 维轴 · 3631 个预注册实验格。">
+<meta property="og:image" content="assets/film-poster.jpg">
+<link rel="icon" href="assets/kiki-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ═══════════════════ NAV ═══════════════════ -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top" aria-label="PMA 首页">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 7h5l11 10M4 17h5L20 7"/><path d="M17 7h3v3M17 17h3v-3"/></svg>
+      </span>
+      <span class="brand-name">PMA</span>
+      <span class="brand-sub">程序性记忆体</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#film">短片</a>
+      <a href="#how">机制</a>
+      <a href="#units">件库</a>
+      <a href="#product">界面</a>
+      <a href="#evidence">结果</a>
+      <a href="#team">团队</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost btn-sm" href="#evidence">研究结果</a>
+      <a class="btn btn-solid btn-sm" href="#units">探索 53 个件 <span aria-hidden="true">→</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="打开菜单" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<section class="hero" id="top">
+  <div class="hero-media" aria-hidden="true">
+    <div class="hero-mosaic" id="heroMosaic"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-grid-lines"></div>
+    <div class="hero-spot" id="heroSpot"></div>
+  </div>
+
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <p class="kicker" data-reveal><span class="kicker-dot"></span>PMA · Procedural Memory Agent · 2023 级毕业设计</p>
+      <h1 class="hero-title" id="heroTitle" aria-label="把一个风格，变成可以执行的东西。">
+        <span class="ln"><span class="ch">把</span><span class="ch">一</span><span class="ch">个</span><span class="ch">风</span><span class="ch">格</span><span class="ch">，</span></span>
+        <span class="ln"><span class="ch">变</span><span class="ch">成</span><span class="ch hl">可</span><span class="ch hl">以</span><span class="ch hl">执</span><span class="ch hl">行</span><span class="ch hl">的</span><span class="ch">东</span><span class="ch">西</span><span class="ch">。</span></span>
+      </h1>
+      <p class="hero-sub" data-reveal>
+        给几张样例，PMA 把它们放到同一组尺子上量出数字，收紧成区间，编译成一份<strong>程序能检查的规范</strong>。
+        之后只说「照这个来」——不必再带样例，也不训练模型。
+      </p>
+      <div class="hero-actions" data-reveal>
+        <a class="btn btn-solid btn-lg" href="#film"><span class="play-glyph" aria-hidden="true">▶</span> 看 27 秒短片</a>
+        <a class="btn btn-ghost btn-lg" href="#how">它是怎么工作的</a>
+      </div>
+    </div>
+
+    <div class="hero-side" id="heroSide">
+      <div class="spec-card" aria-label="一个真实的件：网格对齐">
+        <div class="spec-head">
+          <span class="spec-tag">件 · proper-gridded</span>
+          <span class="spec-dot" aria-hidden="true"></span>
+        </div>
+        <div class="spec-title">网格对齐</div>
+        <div class="spec-meta">ρ 0.073 · 55 根轴里 4 根可校验 · 12 个样例</div>
+        <ul class="spec-rules" id="heroRules"></ul>
+        <div class="spec-foot"><span>sha256</span><code id="heroSha">4db63f16…</code></div>
+      </div>
+      <div class="spec-float spec-float-a"><span class="pill-dot green"></span>PMA 已开启 · 网格对齐</div>
+      <div class="spec-float spec-float-b"><code>check.json</code> 已上锁</div>
+    </div>
+  </div>
+
+  <div class="hero-stats" data-reveal>
+    <div class="wrap hero-stats-grid">
+      <div><b data-count="53">53</b><span>个「件」<small>视觉 31 · 文本 16 · 编程 6</small></span></div>
+      <div><b data-count="55">55</b><span>维视觉轴<small>版式 14 · 颜色 23 · 纹理 18</small></span></div>
+      <div><b data-count="3631">3631</b><span>个预注册实验格<small>100% 完成</small></span></div>
+      <div><b data-count="0">0</b><span>次模型训练<small>冻结模型 + 确定性测量</small></span></div>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#film" aria-label="向下滚动"><span></span></a>
+</section>
+
+<!-- ═══════════════════ 01 短片 ═══════════════════ -->
+<section class="section film-sec" id="film">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="kicker"><span class="kicker-dot"></span>01 / 短片 · Film</p>
+      <h2>两次尝试，<br>都失败在同一个地方。</h2>
+      <p class="lead">告诉它风格的名字，它给你教科书里的平均值；丢给它一张截图，它几乎原样照抄。中间缺的那一层，就是 PMA 要造的东西。下面 27 秒，是用仓库里真实数据跑出来的片子。</p>
+    </div>
+
+    <div class="film-frame" data-reveal>
+      <div class="film-glow" aria-hidden="true"></div>
+      <div class="film-shell">
+        <video id="filmVideo" class="film-video" muted loop playsinline preload="metadata" poster="assets/film-poster.jpg">
+          <source src="assets/film.mp4" type="video/mp4">
+        </video>
+        <button class="film-toggle" id="filmToggle" aria-label="播放或暂停短片"><span class="ico-play" aria-hidden="true"></span></button>
+        <div class="film-bar">
+          <button class="film-mini" id="filmMini" aria-label="播放或暂停"><span class="ico-play" aria-hidden="true"></span></button>
+          <div class="film-progress" id="filmProgress"><i></i></div>
+          <span class="film-time" id="filmTime">0:00 / 0:28</span>
+          <span class="film-badge">真实数据 · 300 张样例</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="film-notes">
+      <div class="film-note" data-reveal><b>300</b><span>张真实样例：20 内容 × 15 风格</span></div>
+      <div class="film-note" data-reveal><b>14 → 4</b><span>14 根版式轴，只有 4 根可校验</span></div>
+      <div class="film-note" data-reveal><b>69.4%</b><span>分得开「这是哪种风格」</span></div>
+      <div class="film-note" data-reveal><b>R² ≈ 1%</b><span>分不开「同一种风格里哪张更好」</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 02 机制（滚动叙事） ═══════════════════ -->
+<section class="scrolly" id="how">
+  <div class="scrolly-sticky">
+    <div class="wrap scrolly-grid">
+      <div class="scrolly-copy">
+        <p class="kicker"><span class="kicker-dot"></span>02 / 机制 · Mechanism</p>
+        <h2 class="scrolly-title">一个「件」：<br>五步编译。</h2>
+        <div class="scenes" id="scenes">
+          <article class="scene" data-i="0">
+            <div class="scene-k">STEP 01 / 抽取</div>
+            <h3>每张样例，放到同一组尺子上量一遍。</h3>
+            <p>视觉样例走 55 维轴：14 个版式美学测度（Ngo 等，2003）＋ 23 个颜色量 ＋ 18 个纹理量；文本走 16 个中文文体量；代码走 16 个 AST 量。<strong>这一步不调用模型，是编程算的</strong>——同一张图永远量出同一组数。</p>
+            <div class="scene-facts"><span>12 张样例</span><em>→</em><span>12 × 55 的轴向量矩阵</span></div>
+          </article>
+          <article class="scene" data-i="1">
+            <div class="scene-k">STEP 02 / 铺开</div>
+            <h3>看每根尺子上，这几张散得有多开。</h3>
+            <p>离散度 = 四分位距 ÷ 冻结参考尺度。散得越开，说明这个风格在这根尺子上越没讲究；散得越紧，才可能成为一条规则。尺度来自固定的参考集，不用当前样例临时估计。</p>
+            <div class="scene-facts"><span>spread = IQR ÷ scale<sub>a</sub></span><em>·</em><span>尺度跨批冻结</span></div>
+          </article>
+          <article class="scene" data-i="2">
+            <div class="scene-k">STEP 03 / 收紧</div>
+            <h3>够紧的轴留下，其余写明「为什么不收」。</h3>
+            <p>四重守卫：坍缩检测、零方差检测、样本不足、区间过窄。通过守卫的轴标为可校验，按分位点取区间；作废的轴要写清原因，不许静默丢掉。ρ = 可校验轴数 ÷ 总轴数，<strong>由数据算出，人不许写死</strong>。</p>
+            <div class="scene-facts"><span>55 根里 4 根留下</span><em>→</em><span>ρ = 4/55 = 0.073</span></div>
+          </article>
+          <article class="scene" data-i="3">
+            <div class="scene-k">STEP 04 / 编译</div>
+            <h3>把区间写成检查表，钉上 sha256。</h3>
+            <p>每条可校验轴编译成一条规则：轴名、下界、上界。整份 <code>check.json</code> 被哈希钉死——<strong>手改不了</strong>，标准不会在你不知道的时候变。要改，只能重跑整条编译流程。</p>
+            <div class="scene-facts"><span>check.json</span><em>·</em><span>sha256 4db63f16…</span></div>
+          </article>
+          <article class="scene" data-i="4">
+            <div class="scene-k">STEP 05 / 自检</div>
+            <h3>拿自己的样例回头测一遍，不过就放宽。</h3>
+            <p>如果连自己的样例都认不出来，就把区间向失败值扩展，并记录放宽前后的 ρ。放宽之后仍认不出自己的件，在界面上标红「判据不稳」——<strong>选它判定会给出错答案</strong>。</p>
+            <div class="scene-facts"><span>留一认己均值 0.7192</span><em>·</em><span>31 个视觉件：15 合格 / 11 勉强 / 5 弱</span></div>
+          </article>
+        </div>
+        <div class="scene-dots" id="sceneDots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+
+      <div class="stage" id="stage" data-scene="0">
+        <div class="stage-samples" id="stageSamples" aria-label="10 个真实样例"></div>
+        <div class="stage-ruler-head">
+          <span class="stage-ruler-title">proper-gridded · 55 根轴的离散度</span>
+          <span class="stage-legend"><i class="lg lg-on"></i>可校验 4 <i class="lg lg-off"></i>未通过 51</span>
+        </div>
+        <div class="stage-ruler" id="stageRuler"></div>
+        <div class="stage-code" id="stageCode">
+          <pre data-code="0"><span class="c-dim"># 12 张样例 → 12 × 55 的轴向量矩阵（节选）</span>
+<span class="c-key">c01.svg</span>  equilibrium <span class="c-num">0.021</span>  symmetry <span class="c-num">0.118</span>  density <span class="c-num">0.504</span> …
+<span class="c-key">c02.svg</span>  equilibrium <span class="c-num">0.144</span>  symmetry <span class="c-num">0.231</span>  density <span class="c-num">0.681</span> …
+<span class="c-key">c03.svg</span>  equilibrium <span class="c-num">0.087</span>  symmetry <span class="c-num">0.052</span>  density <span class="c-num">0.593</span> …</pre>
+          <pre data-code="1"><span class="c-dim"># spread = IQR ÷ scale_a  （scale_a 来自冻结参考集）</span>
+<span class="c-key">"equilibrium"</span>: { <span class="c-key">"spread"</span>: <span class="c-num">0.0975</span> }   <span class="c-dim">← 最紧，留下</span>
+<span class="c-key">"symmetry"</span>:    { <span class="c-key">"spread"</span>: <span class="c-num">0.6164</span> }   <span class="c-dim">← 太散，作废</span>
+<span class="c-key">"density"</span>:     { <span class="c-key">"spread"</span>: <span class="c-num">0.8720</span> }   <span class="c-dim">← 太散，作废</span></pre>
+          <pre data-code="2"><span class="c-dim"># 四重守卫：坍缩 / 零方差 / 样本不足 / 区间过窄</span>
+<span class="c-key">"equilibrium"</span>: { "lo": <span class="c-num">0.0199</span>, "hi": <span class="c-num">0.1460</span>, "checkable": <span class="c-on">true</span>,  "reason": "relaxed" },
+<span class="c-key">"symmetry"</span>:    { "lo": -0.0572, "hi": 0.3612, "checkable": <span class="c-off">false</span>, "reason": "loose" },
+<span class="c-dim">… 共 55 根轴，4 根 checkable；ρ = 4/55 = 0.073</span></pre>
+          <pre data-code="3">{
+  <span class="c-key">"check"</span>: { <span class="c-key">"version"</span>: 1, <span class="c-key">"n_axes"</span>: 55, <span class="c-key">"rules"</span>: {
+      <span class="c-key">"equilibrium"</span>: { "index": 1,  "lo": 0.0199238, "hi": 0.1459603 },
+      <span class="c-key">"unity"</span>:       { "index": 5,  "lo": 0.0317164, "hi": 0.4021200 },
+      <span class="c-key">"economy"</span>:     { "index": 10, "lo": 0.1157424, "hi": 0.4471472 },
+      <span class="c-key">"order"</span>:       { "index": 13, "lo": 0.0043106, "hi": 0.4821095 } } },
+  <span class="c-key">"sha256"</span>: <span class="c-str">"4db63f167de5079f2917084c84f160c131a32f2a8a1667517610f37f91ef8cee"</span>
+}</pre>
+          <pre data-code="4"><span class="c-h1"># 网格对齐（gridded）</span>
+
+版式风格件。作画时：网格对齐。
+
+- ρ = 0.29（校验 4 个轴：regularity, economy, equilibrium, balance）
+- 由 12 个样例编译；scale_a 来自冻结参考集
+- 留一认己 0.7192 · 31 个视觉件：15 合格 / 11 勉强 / 5 弱</pre>
+        </div>
+        <div class="stage-badge" id="stageBadge">
+          <span class="sb-k">留一认己</span><span class="sb-v">0.7192</span><span class="sb-s">31 个视觉件 · 15 合格</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="scrolly-rail" aria-hidden="true"><i id="scrollyFill"></i></div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 03 件库（横向滚动） ═══════════════════ -->
+<section class="hscroll" id="units">
+  <div class="hscroll-sticky">
+    <div class="wrap hscroll-head">
+      <div>
+        <p class="kicker"><span class="kicker-dot"></span>03 / 件库 · Library</p>
+        <h2>53 个件，每一个都真实存在。</h2>
+      </div>
+      <div class="filter" id="unitFilter" role="tablist" aria-label="按载体筛选">
+        <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">全部 <span>53</span></button>
+        <button class="filter-btn" data-filter="visual" role="tab" aria-selected="false">视觉 <span>31</span></button>
+        <button class="filter-btn" data-filter="text" role="tab" aria-selected="false">文本 <span>16</span></button>
+        <button class="filter-btn" data-filter="code" role="tab" aria-selected="false">编程 <span>6</span></button>
+      </div>
+    </div>
+    <div class="hscroll-viewport">
+      <div class="hscroll-track" id="hTrack"></div>
+    </div>
+    <div class="wrap hscroll-foot">
+      <span class="hscroll-hint" id="hHint">继续向下滚动，横向浏览全部 53 个件 →</span>
+      <span class="hscroll-count"><b id="hSeen">01</b> / <span id="hTotal">53</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 04 界面 ═══════════════════ -->
+<section class="section section-alt product-sec" id="product">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="kicker"><span class="kicker-dot"></span>04 / 界面 · kiki</p>
+      <h2>它不是一个脚本，<br>是一个能上手用的界面。</h2>
+      <p class="lead">界面品牌叫 <strong>kiki</strong>，跑在本机。三栏布局：左边工作区，中间对话与输入，右边 PMA 操作台。下面的每一张都是真实运行的截图。</p>
+    </div>
+
+    <div class="shot-layout" data-reveal>
+      <div class="shot-tabs" id="shotTabs" role="tablist" aria-label="界面截图">
+        <button class="shot-tab is-active" data-shot="home" role="tab" aria-selected="true"><span class="shot-k">01</span><span class="shot-t">开始页</span><span class="shot-d">三类入口与状态条</span></button>
+        <button class="shot-tab" data-shot="chat" role="tab" aria-selected="false"><span class="shot-k">02</span><span class="shot-t">对话与产物</span><span class="shot-d">PMA 开启 · 上一版通过</span></button>
+        <button class="shot-tab" data-shot="gallery" role="tab" aria-selected="false"><span class="shot-k">03</span><span class="shot-t">风格画廊 · 视觉</span><span class="shot-d">31 种版式与画风</span></button>
+        <button class="shot-tab" data-shot="galleryText" role="tab" aria-selected="false"><span class="shot-k">04</span><span class="shot-t">风格画廊 · 文本</span><span class="shot-d">16 种文体</span></button>
+        <button class="shot-tab" data-shot="ask" role="tab" aria-selected="false"><span class="shot-k">05</span><span class="shot-t">问这件</span><span class="shot-d">答案带依据，可当场核对</span></button>
+        <button class="shot-tab" data-shot="console" role="tab" aria-selected="false"><span class="shot-k">06</span><span class="shot-t">PMA 控制台</span><span class="shot-d">件库 / 新建 / 产物 / 维护</span></button>
+        <button class="shot-tab" data-shot="models" role="tab" aria-selected="false"><span class="shot-k">07</span><span class="shot-t">PMA 模型</span><span class="shot-d">可配置任意模型通道</span></button>
+      </div>
+      <div class="shot-stage">
+        <div class="browser-frame">
+          <div class="browser-bar">
+            <span class="bdot"></span><span class="bdot"></span><span class="bdot"></span>
+            <span class="burl">127.0.0.1:7410</span>
+            <span class="bframe-tag">kiki · 真实截图</span>
+          </div>
+          <div class="shot-view" id="shotView">
+            <img class="shot-img is-active" data-shot="home" src="assets/shots/ui-home.png" alt="kiki 开始页：三栏布局与四张任务卡" loading="lazy">
+            <img class="shot-img" data-shot="chat" src="assets/shots/ui-chat.png" alt="kiki 对话页：PMA 开启，产物卡片与判据" loading="lazy">
+            <img class="shot-img" data-shot="gallery" src="assets/shots/ui-gallery.png" alt="kiki 右栏风格画廊（视觉）" loading="lazy">
+            <img class="shot-img" data-shot="galleryText" src="assets/shots/ui-gallery-text.png" alt="kiki 右栏风格画廊（文本）" loading="lazy">
+            <img class="shot-img" data-shot="ask" src="assets/shots/ui-ask.png" alt="问这件：答案与依据" loading="lazy">
+            <img class="shot-img" data-shot="console" src="assets/shots/ui-console-library.png" alt="设置 → PMA 控制台 · 件库" loading="lazy">
+            <img class="shot-img" data-shot="models" src="assets/shots/ui-pma-model-edit.png" alt="设置 → PMA 模型：可编辑的模型通道" loading="lazy">
+          </div>
+        </div>
+        <p class="shot-cap" id="shotCap">开始页：中间是输入框与任务卡，右侧给出视觉 / 文本 / 编程三类入口。输入框上方的状态条是空白会话里唯一能到达 PMA 操作台的路。</p>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <article class="feature" data-reveal>
+        <h3>强制重做，不是劝它</h3>
+        <p>挂在 <code>agent/turn-stopping</code> 钩子上：模型认为干完了、准备关这一轮时，检查说不合格，就把「哪根轴、期望多少、实际多少」塞回去，最多重做 3 次。<strong>是代码拦住，不是提示词里商量。</strong></p>
+      </article>
+      <article class="feature" data-reveal>
+        <h3>状态可见，也可以撤销</h3>
+        <p>输入框上方：<code>PMA · 未开启</code> / <code>PMA 已开启 · 视觉 · 网格对齐</code>。会话顶部胶囊的圆点显示上一版过没过——空心未开、绿通过、红打回、灰未校验。关掉开关就回到普通对话。</p>
+      </article>
+      <article class="feature" data-reveal>
+        <h3>模型通道，自己配</h3>
+        <p>设置 → PMA 模型：DeepSeek 官方、Open Design、火山方舟 ARK 开箱即用，也可以「新增模型配置」填 Base URL、协议、模型与 API 密钥。<strong>界面只写入密钥，永不显示已保存的值。</strong></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 05 结果（纸面） ═══════════════════ -->
+<section class="section paper" id="evidence">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="kicker kicker-paper"><span class="kicker-dot"></span>05 / 结果 · Evidence</p>
+      <h2>系统成立了。<br>方法，没有。</h2>
+      <p class="lead">按预注册跑完 3631 个实验格，又在三类载体、两种判定机制、两个风格家族上重复检验。结论是否定的——而且否定得比预期彻底。</p>
+    </div>
+
+    <div class="verdict-band" data-reveal>
+      <div class="verdict-big"><span class="vb-num" data-count="0">0</span><span class="vb-of">/ 5</span></div>
+      <div class="verdict-text">
+        <h3>五档配置里，没有一档显著优于「只给样例」。</h3>
+        <p>C0 仅内容 · C1 样例（基线） · C2 再加规范 + 校验 + 重试 · C3 再加原语限制 · C4 再加额外样例。五个 p 值：<code>.63 / .26 / .30 / .10 / .86</code>。</p>
+      </div>
+    </div>
+
+    <div class="big-numbers">
+      <div class="big-num" data-reveal><b>R² ≈ 1<span>%</span></b><p>轴对「同一种风格里，哪一个更好」的预测力。五种口径 0–3%，符号都不稳。</p></div>
+      <div class="big-num" data-reveal><b>69.4<span>%</span></b><p>14 根几何轴分得开「这是哪种风格」（瞎猜 16.7%）；三通道合并到 87.5%。</p></div>
+      <div class="big-num" data-reveal><b>−22.3<span>%</span></b><p>压窄多样性的是「给样例」，不是「收紧区间」（−0.5%）。</p></div>
+      <div class="big-num" data-reveal><b>9.8<span>M</span></b><p>强制重做一次海报任务的 token 代价——十几分钟，而质量没有提升。</p></div>
+    </div>
+
+    <div class="evidence-grid">
+      <figure class="ev-fig" data-reveal>
+        <img src="assets/fig-ladder.png" alt="五档阶梯相对 C1 的差值柱状图，全部不显著" loading="lazy">
+        <figcaption>五档阶梯相对「只给样例」的 ΔD<sub>s</sub>（负 = 更接近风格）。误差棒为 95% 置信区间，全部跨过 0。</figcaption>
+      </figure>
+      <div class="ev-table-wrap" data-reveal>
+        <table class="ev-table">
+          <thead><tr><th>档位</th><th>加了什么</th><th>D<sub>s</sub>（proper 件）</th><th>相对 C1</th><th>p</th></tr></thead>
+          <tbody>
+            <tr><td>C0</td><td>只有内容</td><td>7.428</td><td>+0.097</td><td>0.63</td></tr>
+            <tr class="is-base"><td>C1</td><td>样例（基线）</td><td>7.331</td><td>—</td><td>—</td></tr>
+            <tr class="is-bad"><td>C2</td><td>+ 规范 + 校验 + 重试</td><td>7.561</td><td>+0.230 <em>更差</em></td><td>0.26</td></tr>
+            <tr><td>C3</td><td>+ 原语限制</td><td>7.183</td><td>−0.147</td><td>0.30</td></tr>
+            <tr><td>C4</td><td>+ 额外样例</td><td>7.201</td><td>−0.129</td><td>0.10</td></tr>
+          </tbody>
+        </table>
+        <p class="ev-note">D<sub>s</sub> 越小越接近风格。C2 的点估计反而变差（+0.230），在另一套独立重建的件上复现并达到显著——<strong>方向是「更差」，不是「更好」</strong>。</p>
+      </div>
+    </div>
+
+    <div class="root-cause" data-reveal>
+      <div class="rc-num">R² ≈ 1<span>%</span></div>
+      <div class="rc-body">
+        <h3>为什么失效：轴空间分得开「哪种风格」，分不开「哪一个更好」。</h3>
+        <p>于是规范无从判断「往哪调」。你告诉模型「你在第 9 根轴上偏了 0.217」，它不知道那意味着什么。<strong>检查一个与目标无关的量，本身不产生信号。</strong></p>
+      </div>
+    </div>
+
+    <div class="evidence-two">
+      <figure class="ev-fig" data-reveal>
+        <img src="assets/fig-orthogonal.png" alt="满足规范与离风格远近无关；违反越多并不更远" loading="lazy">
+        <figcaption>左：按 D<sub>s</sub> 五分位分组，通过率基本持平（52/51/54/63/57%）。右：违反的轴数越多，并不更远。判据与目标正交。</figcaption>
+      </figure>
+      <figure class="ev-fig" data-reveal>
+        <img src="assets/fig-carriers.png" alt="三类载体上样例有效、规范无效" loading="lazy">
+        <figcaption>换载体，同一个结构：<strong>加样例有效，加规范无效</strong>。版式 R² 1.0% · 文本 10.7% · 代码 7.8%——限制是载体相关的。</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ 06 边界 + 团队 ═══════════════════ -->
+<section class="section" id="limits">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="kicker"><span class="kicker-dot"></span>06 / 边界 · Limits</p>
+      <h2>一份自己写的不合格清单。</h2>
+      <p class="lead">否定结论最怕「你们只是没调好」。所以每一条能想到的反驳，我们都先自己试了一遍，并写进了论文。</p>
+    </div>
+
+    <div class="limit-grid">
+      <article class="limit-card" data-reveal><span class="limit-tag">局限</span><h3>「未证实」不等于「已证伪」</h3><p>H1 的观测效应 −0.237，但 95% 置信区间的近零侧边界是 0.41。理论最小可检测效应约 0.31，要把它和 0 分开需要约四倍样本。</p></article>
+      <article class="limit-card" data-reveal><span class="limit-tag">局限</span><h3>轴量得到版面，量不到画风</h3><p>14 根轴是几何量：密度、对称、平衡、对齐、比例。它看得见版面，看不见笔触。印象派和水墨在它的坐标系里几乎是同一个点。</p></article>
+      <article class="limit-card" data-reveal><span class="limit-tag tag-warn">未证实</span><h3>AI 判官只有方向性证据</h3><p>弱件 0.725 vs 测量 0.609，配对差 +0.116，但 95% CI [−0.408, +0.639] 跨过 0。按这个 sd 要检到显著需要约 65 个件，库里只有 31 个视觉件。</p></article>
+      <article class="limit-card" data-reveal><span class="limit-tag tag-warn">缺陷</span><h3>两条路径曾给出不同答案</h3><p>24 个非几何件上，<code>/check</code> 与 <code>match</code> 只有 20.6% 选同一个件。这是已知错配，没有粉饰。</p></article>
+      <article class="limit-card" data-reveal><span class="limit-tag">局限</span><h3>阈值字段在大半件上是退化的</h3><p>它取自「同件内部散度」，不随「异件之间有多开」调整。与假阳率的相关 r=0.922，12 个件假阳率超过 40%——但判定不看它。</p></article>
+      <article class="limit-card" data-reveal><span class="limit-tag tag-done">已修</span><h3>它曾经假装在工作</h3><p>2026-10-26 到 11-02，真实界面里的 check 是个桩，永远不会失败。发现它、换成真判据，并让 53/53 个件全部可用，是收尾前最要紧的两件事。</p></article>
+    </div>
+
+    <div class="overturn" data-reveal>
+      <div class="overturn-head">
+        <h3>我们推翻过自己的东西</h3>
+        <p>下面每一条，都曾是团队自己相信的结论，后来被自己的实验推翻。</p>
+      </div>
+      <ul class="overturn-list">
+        <li><span>01</span><p>原以为「限制可用图元」是唯一有效的干预——拆开后不成立（<code>+0.007，p=0.85</code>），它只是在抵消规范造成的损伤。</p></li>
+        <li><span>02</span><p>原以为风格在自条件下稳定——三轮后累积漂移 <code>+0.255，p=0.011</code>。</p></li>
+        <li><span>03</span><p>原以为体检合格 23 个件——那是选择偏差，嵌套验证后掉到 15 个。</p></li>
+        <li><span>04</span><p>原以为找到了 47 对近重复件——加约束后降到 23 对，最近的一对也不算重复。</p></li>
+      </ul>
+    </div>
+
+    <blockquote class="manifesto" data-reveal>
+      <p>系统成立，方法不成立。</p>
+      <cite>规范可以被稳定构造、被强制执行；但「满足规范」与「做得更好」这两件事实测正交。</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- ═══════════════════ 07 团队 ═══════════════════ -->
+<section class="section section-alt" id="team">
+  <div class="wrap">
+    <div class="sec-head" data-reveal>
+      <p class="kicker"><span class="kicker-dot"></span>07 / 团队 · Team</p>
+      <h2>三条接力链路，合起来才讲得完。</h2>
+      <p class="lead">一个选题，按方法论环节分成「构造 → 运行 → 检验」三条完整链路。每个人从零走到一个结论，而不是各做一块模块。</p>
+    </div>
+
+    <div class="team-grid">
+      <article class="team-card" data-reveal>
+        <div class="team-role">甲</div>
+        <div class="team-stage">构造</div>
+        <h3>田伟亮</h3>
+        <p class="team-sub">风格规范的自动构建与可构造性验证</p>
+        <p class="team-claim">「件能造出来——五步算子、55 维轴、四重守卫。但件自己认自己的均值只有 0.7192，31 个视觉件里 15 个合格。」</p>
+        <div class="team-tags"><span>五步算子</span><span>四重守卫</span><span>PMA 控制台</span></div>
+      </article>
+      <article class="team-card" data-reveal>
+        <div class="team-role">乙</div>
+        <div class="team-stage">运行</div>
+        <h3>赵豪圣</h3>
+        <p class="team-sub">生成结果的强制校验机制及其代价</p>
+        <p class="team-claim">「强制重做真的会发生（3 次 steer 的现场日志），代价是 9.8M token 和十几分钟。而且越改不一定越近。」</p>
+        <div class="team-tags"><span>apply 闭环</span><span>轮末拦截</span><span>操作台</span></div>
+      </article>
+      <article class="team-card" data-reveal>
+        <div class="team-role">丙</div>
+        <div class="team-stage">检验</div>
+        <h3>宋振榆</h3>
+        <p class="team-sub">规范约束下的生成有效性检验</p>
+        <p class="team-claim">「3631 格里没有一档显著优于『只给样例』。根因是轴对风格内好坏的预测力只有约 1%。」</p>
+        <div class="team-tags"><span>预注册实验</span><span>D_s 度量</span><span>呈现与外观</span></div>
+      </article>
+    </div>
+
+    <div class="school-line" data-reveal>
+      <span class="school-mark">西华大学 · 计算机与软件工程学院</span>
+      <span class="school-dot"></span><span>2023 级本科毕业设计</span>
+      <span class="school-dot"></span><span>题目：基于大语言模型的免训练风格规范编译器的设计与实现</span>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer class="footer">
+  <div class="wrap footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo">PMA</div>
+      <p>Procedural Memory Agent · 程序性记忆体<br>补行为，不补知识。</p>
+    </div>
+    <div class="footer-cols">
+      <div><h4>站内</h4><a href="#film">短片</a><a href="#how">机制</a><a href="#units">件库</a><a href="#product">界面</a></div>
+      <div><h4>研究</h4><a href="#evidence">结果</a><a href="#limits">边界</a><a href="#team">团队</a></div>
+      <div><h4>数字</h4><span>53 个件 · 55 维轴</span><span>3631 预注册实验格</span><span>53/53 运行时可用</span></div>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>本站截图与短片取自本地真实运行的 kiki 界面与仓库数据；件库数据来自 <code>data/units/</code>，可逐项复核。</p>
+    <p>© 2026 PMA · 西华大学计算机与软件工程学院</p>
+  </div>
+  <div class="footer-word" aria-hidden="true">PMA</div>
+</footer>
+
+<!-- ═══════════════════ UNIT MODAL ═══════════════════ -->
+<div class="modal" id="unitModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="关闭">×</button>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="assets/data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

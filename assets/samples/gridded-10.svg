@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <rect width="1500" height="1000" fill="#ffffff"/>
+  <g>
+    <!-- 第 1 行 第 1 列 -->
+    <g transform="translate(375,250)">
+      <circle cx="0" cy="0" r="18" fill="#f4c542"/>
+      <ellipse cx="0" cy="-42" rx="16" ry="28" fill="#e86a92"/>
+      <ellipse cx="0" cy="42" rx="16" ry="28" fill="#e86a92"/>
+      <ellipse cx="-42" cy="0" rx="28" ry="16" fill="#e86a92"/>
+      <ellipse cx="42" cy="0" rx="28" ry="16" fill="#e86a92"/>
+      <ellipse cx="-30" cy="-30" rx="16" ry="28" fill="#e86a92" transform="rotate(-45 -30 -30)"/>
+      <ellipse cx="30" cy="-30" rx="16" ry="28" fill="#e86a92" transform="rotate(45 30 -30)"/>
+      <ellipse cx="-30" cy="30" rx="16" ry="28" fill="#e86a92" transform="rotate(45 -30 30)"/>
+      <ellipse cx="30" cy="30" rx="16" ry="28" fill="#e86a92" transform="rotate(-45 30 30)"/>
+      <rect x="-6" y="58" width="12" height="92" fill="#4a9b5a"/>
+    </g>
+    <!-- 第 1 行 第 2 列 -->
+    <g transform="translate(750,250)">
+      <circle cx="0" cy="0" r="18" fill="#f4c542"/>
+      <ellipse cx="0" cy="-42" rx="16" ry="28" fill="#e86a92"/>
+      <ellipse cx="0" cy="42" rx="16" ry="28" fill="#e86a92"/>
+      <ellipse cx="-42" cy="0" rx="28" ry="16" fill="#e86a92"/>
+      <ellipse cx="42" cy="0" rx="28" ry="16" fill="#e86a92"/>
+      <ellipse cx="-30" cy="-30" rx="16" ry="28" fill="#e86a92" transform="rotate(-45 -30 -30)"/>
+      <ellipse cx="30" cy="-30" rx="16" ry="28" fill="#e86a92" transform="rotate(45 30 -30)"/>
+      <ellipse cx="-30" cy="30" rx="16" ry="28" fill="#e86a92" transform="rotate(45 -30 30)"/>
+      <ellipse cx="30" cy="30" rx="16" ry="28" fill="#e86a92" transform="rotate(-45 30 30)"/>
+      <rect x="-6" y="58" width="12" height="92" fill="#4a9b5a"/>
+    </g>
+    <!-- 第 1 行 第 3 列 -->
+    <g transform="translate(1125,250)">
+      <circle cx="0" cy="0" r="18" fill="#f4c542"/>
+      <ellipse cx="0" cy="-42" rx="16" ry="28" fill="#e86a92"/>
+      <ellipse cx="0" cy="42" rx="16" ry="28" fill="#e86a92"/>
+      <ellipse cx="-42" cy="0" rx="28" ry="16" fill="#e86a92"/>
+      <ellipse cx="42" cy="0" rx="28" ry="16" fill="#e86a92"/>
+      <ellipse cx="-30" cy="-30" rx="16" ry="28" fill="#e86a92" transform="rotate(-45 -30 -30)"/>
+      <ellipse cx="30" cy="-30" rx="16" ry="28" fill="#e86a92" transform="rotate(45 30 -30)"/>
+      <ellipse cx="-30" cy="30" rx="16" ry="28" fill="#e86a92" transform="rotate(45 -30 30)"/>
+      <ellipse cx="30" cy="30" rx="16" ry="28" fill="#e86a92" transform="rotate(-45 30 30)"/>
+      <rect x="-6" y="58" width="12" height="92" fill="#4a9b5a"/>
+    </g>
+    <!-- 第 2 行 第 1 列 -->
+    <g transform="translate(375,750)">
+      <circle cx="0" cy="0" r="18" fill="#f4c542"/>
+      <ellipse cx="0" cy="-42" rx="16" ry="28" fill="#e86a92"/>
+      <ellipse cx="0" cy="42" rx="16" ry="28" fill="#e86a92"/>
+      <ellipse cx="-42" cy="0" rx="28" ry="16" fill="#e86a92"/>
+      <ellipse cx="42" cy="0" rx="28" ry="16" fill="#e86a92"/>
+      <ellipse cx="-30" cy="-30" rx="16" ry="28" fill="#e86a92" transform="rotate(-45 -30 -30)"/>
+      <ellipse cx="30" cy="-30" rx="16" ry="28" fill="#e86a92" transform="rotate(45 30 -30)"/>
+      <ellipse cx="-30" cy="30" rx="16" ry="28" fill="#e86a92" transform="rotate(45 -30 30)"/>
+      <ellipse cx="30" cy="30" rx="16" ry="28" fill="#e86a92" transform="rotate(-45 30 30)"/>
+      <rect x="-6" y="58" width="12" height="92" fill="#4a9b5a"/>
+    </g>
+    <!-- 第 2 行 第 2 列 -->
+    <g transform="translate(750,750)">
+      <circle cx="0" cy="0" r="18" fill="#f4c542"/>
+      <ellipse cx="0" cy="-42" rx="16" ry="28" fill="#e86a92"/>
+      <ellipse cx="0" cy="42" rx="16" ry="28" fill="#e86a92"/>
+      <ellipse cx="-42" cy="0" rx="28" ry="16" fill="#e86a92"/>
+      <ellipse cx="42" cy="0" rx="28" ry="16" fill="#e86a92"/>
+      <ellipse cx="-30" cy="-30" rx="16" ry="28" fill="#e86a92" transform="rotate(-45 -30 -30)"/>
+      <ellipse cx="30" cy="-30" rx="16" ry="28" fill="#e86a92" transform="rotate(45 30 -30)"/>
+      <ellipse cx="-30" cy="30" rx="16" ry="28" fill="#e86a92" transform="rotate(45 -30 30)"/>
+      <ellipse cx="30" cy="30" rx="16" ry="28" fill="#e86a92" transform="rotate(-45 30 30)"/>
+      <rect x="-6" y="58" width="12" height="92" fill="#4a9b5a"/>
+    </g>
+    <!-- 第 2 行 第 3 列 -->
+    <g transform="translate(1125,750)">
+      <circle cx="0" cy="0" r="18" fill="#f4c542"/>
+      <ellipse cx="0" cy="-42" rx="16" ry="28" fill="#e86a92"/>
+      <ellipse cx="0" cy="42" rx="16" ry="28" fill="#e86a92"/>
+      <ellipse cx="-42" cy="0" rx="28" ry="16" fill="#e86a92"/>
+      <ellipse cx="42" cy="0" rx="28" ry="16" fill="#e86a92"/>
+      <ellipse cx="-30" cy="-30" rx="16" ry="28" fill="#e86a92" transform="rotate(-45 -30 -30)"/>
+      <ellipse cx="30" cy="-30" rx="16" ry="28" fill="#e86a92" transform="rotate(45 30 -30)"/>
+      <ellipse cx="-30" cy="30" rx="16" ry="28" fill="#e86a92" transform="rotate(45 -30 30)"/>
+      <ellipse cx="30" cy="30" rx="16" ry="28" fill="#e86a92" transform="rotate(-45 30 30)"/>
+      <rect x="-6" y="58" width="12" height="92" fill="#4a9b5a"/>
+    </g>
+  </g>
+</svg>

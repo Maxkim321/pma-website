@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" width="1500" height="1000">
+  <rect width="1500" height="1000" fill="#ffffff"/>
+
+  <!-- 3 columns x 2 rows grid, cell 300x300, gap 80 -->
+  <!-- Grid origin: x = 270, y = 170 -->
+
+  <!-- Row 1, Col 1 -->
+  <g>
+    <rect x="270" y="170" width="300" height="300" fill="#e8e8e8"/>
+    <polygon points="270,170 420,50 570,170" fill="#c8c8c8"/>
+    <rect x="380" y="300" width="80" height="170" fill="#888888"/>
+    <rect x="480" y="260" width="60" height="60" fill="#a0c8e8"/>
+  </g>
+
+  <!-- Row 1, Col 2 -->
+  <g>
+    <rect x="650" y="170" width="300" height="300" fill="#e8e8e8"/>
+    <polygon points="650,170 800,50 950,170" fill="#c8c8c8"/>
+    <rect x="760" y="300" width="80" height="170" fill="#888888"/>
+    <rect x="860" y="260" width="60" height="60" fill="#a0c8e8"/>
+  </g>
+
+  <!-- Row 1, Col 3 -->
+  <g>
+    <rect x="1030" y="170" width="300" height="300" fill="#e8e8e8"/>
+    <polygon points="1030,170 1180,50 1330,170" fill="#c8c8c8"/>
+    <rect x="1140" y="300" width="80" height="170" fill="#888888"/>
+    <rect x="1240" y="260" width="60" height="60" fill="#a0c8e8"/>
+  </g>
+
+  <!-- Row 2, Col 1 -->
+  <g>
+    <rect x="270" y="550" width="300" height="300" fill="#e8e8e8"/>
+    <polygon points="270,550 420,430 570,550" fill="#c8c8c8"/>
+    <rect x="380" y="680" width="80" height="170" fill="#888888"/>
+    <rect x="480" y="640" width="60" height="60" fill="#a0c8e8"/>
+  </g>
+
+  <!-- Row 2, Col 2 -->
+  <g>
+    <rect x="650" y="550" width="300" height="300" fill="#e8e8e8"/>
+    <polygon points="650,550 800,430 950,550" fill="#c8c8c8"/>
+    <rect x="760" y="680" width="80" height="170" fill="#888888"/>
+    <rect x="860" y="640" width="60" height="60" fill="#a0c8e8"/>
+  </g>
+
+  <!-- Row 2, Col 3 -->
+  <g>
+    <rect x="1030" y="550" width="300" height="300" fill="#e8e8e8"/>
+    <polygon points="1030,550 1180,430 1330,550" fill="#c8c8c8"/>
+    <rect x="1140" y="680" width="80" height="170" fill="#888888"/>
+    <rect x="1240" y="640" width="60" height="60" fill="#a0c8e8"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000">
+  <rect width="1500" height="1000" fill="#ffffff"/>
+  <rect x="620" y="620" width="60" height="260" fill="#6b4f3a"/>
+  <rect x="650" y="700" width="30" height="180" fill="#5a4230"/>
+  <circle cx="650" cy="380" r="180" fill="#2e6f45"/>
+  <circle cx="520" cy="480" r="130" fill="#3d8a58"/>
+  <circle cx="780" cy="480" r="130" fill="#3d8a58"/>
+  <circle cx="650" cy="290" r="130" fill="#4a9e68"/>
+  <circle cx="560" cy="360" r="100" fill="#5cb37a"/>
+  <circle cx="740" cy="360" r="100" fill="#5cb37a"/>
+  <circle cx="650" cy="250" r="90" fill="#6ec78e"/>
+  <circle cx="590" cy="420" r="80" fill="#6ec78e"/>
+  <circle cx="710" cy="420" r="80" fill="#6ec78e"/>
+  <circle cx="650" cy="330" r="70" fill="#85d9a2"/>
+  <circle cx="650" cy="400" r="55" fill="#9ce6b6"/>
+  <rect x="300" y="820" width="900" height="40" fill="#8a9a7b"/>
+  <circle cx="330" cy="800" r="30" fill="#a8b89a"/>
+  <circle cx="420" cy="810" r="26" fill="#a8b89a"/>
+  <circle cx="1180" cy="800" r="30" fill="#a8b89a"/>
+  <circle cx="1090" cy="810" r="26" fill="#a8b89a"/>
+</svg>

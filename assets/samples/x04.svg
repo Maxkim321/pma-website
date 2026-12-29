@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000">
+  <rect width="1500" height="1000" fill="#ffffff"/>
+  <g fill="#1f3a5f">
+    <circle cx="510" cy="350" r="40"/>
+    <circle cx="690" cy="350" r="40"/>
+    <circle cx="870" cy="350" r="40"/>
+    <circle cx="1050" cy="350" r="40"/>
+    <circle cx="510" cy="510" r="40"/>
+    <circle cx="690" cy="510" r="40"/>
+    <circle cx="870" cy="510" r="40"/>
+    <circle cx="1050" cy="510" r="40"/>
+    <circle cx="510" cy="670" r="40"/>
+    <circle cx="690" cy="670" r="40"/>
+    <circle cx="870" cy="670" r="40"/>
+    <circle cx="1050" cy="670" r="40"/>
+  </g>
+</svg>

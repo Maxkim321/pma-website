@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000">
+  <rect width="1500" height="1000" fill="#ffffff"/>
+  <g>
+    <circle cx="450" cy="300" r="80" fill="#1f3a5f"/>
+    <circle cx="450" cy="300" r="48" fill="#ffffff"/>
+    <circle cx="450" cy="300" r="22" fill="#1f3a5f"/>
+
+    <circle cx="750" cy="300" r="80" fill="#1f3a5f"/>
+    <circle cx="750" cy="300" r="48" fill="#ffffff"/>
+    <circle cx="750" cy="300" r="22" fill="#1f3a5f"/>
+
+    <circle cx="1050" cy="300" r="80" fill="#1f3a5f"/>
+    <circle cx="1050" cy="300" r="48" fill="#ffffff"/>
+    <circle cx="1050" cy="300" r="22" fill="#1f3a5f"/>
+
+    <circle cx="450" cy="500" r="80" fill="#1f3a5f"/>
+    <circle cx="450" cy="500" r="48" fill="#ffffff"/>
+    <circle cx="450" cy="500" r="22" fill="#1f3a5f"/>
+
+    <circle cx="750" cy="500" r="80" fill="#1f3a5f"/>
+    <circle cx="750" cy="500" r="48" fill="#ffffff"/>
+    <circle cx="750" cy="500" r="22" fill="#1f3a5f"/>
+
+    <circle cx="1050" cy="500" r="80" fill="#1f3a5f"/>
+    <circle cx="1050" cy="500" r="48" fill="#ffffff"/>
+    <circle cx="1050" cy="500" r="22" fill="#1f3a5f"/>
+
+    <circle cx="450" cy="700" r="80" fill="#1f3a5f"/>
+    <circle cx="450" cy="700" r="48" fill="#ffffff"/>
+    <circle cx="450" cy="700" r="22" fill="#1f3a5f"/>
+
+    <circle cx="750" cy="700" r="80" fill="#1f3a5f"/>
+    <circle cx="750" cy="700" r="48" fill="#ffffff"/>
+    <circle cx="750" cy="700" r="22" fill="#1f3a5f"/>
+
+    <circle cx="1050" cy="700" r="80" fill="#1f3a5f"/>
+    <circle cx="1050" cy="700" r="48" fill="#ffffff"/>
+    <circle cx="1050" cy="700" r="22" fill="#1f3a5f"/>
+  </g>
+</svg>
