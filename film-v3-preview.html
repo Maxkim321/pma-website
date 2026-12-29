@@ -1,20 +1,38 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PMA 短片 v3 预览</title>
+<title>PMA 短片预览</title>
 <style>
   html,body{margin:0;height:100%;background:#08080a;color:#f4f3ef;font-family:"Noto Sans SC","Microsoft YaHei",system-ui,sans-serif}
   .wrap{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;box-sizing:border-box}
   h1{font-size:18px;font-weight:600;letter-spacing:.04em;color:#b6b4ae;margin:0 0 14px}
+  .tabs{display:flex;gap:8px;margin-bottom:14px}
+  .tabs button{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);color:#f4f3ef;border-radius:999px;padding:7px 16px;font-size:13px;cursor:pointer}
+  .tabs button.on{background:#ff6a3d;border-color:transparent;color:#140a05;font-weight:700}
   video{width:min(1100px,96vw);aspect-ratio:16/9;border-radius:16px;background:#000;border:1px solid rgba(255,255,255,.14);box-shadow:0 40px 100px -30px #000}
   p{margin:14px 0 0;font-size:13px;color:#7c7a75}
 </style></head><body>
 <div class="wrap">
-  <h1>PMA 短片 v3 · 62 秒 · 定位 → 怎么用 → 特点</h1>
+  <h1 id="title">PMA 短片 v3 · 62 秒 · 定位 → 怎么用 → 特点</h1>
+  <div class="tabs">
+    <button data-k="v3" class="on">62 秒 · 官网版</button>
+    <button data-k="v4">3 分钟 · 详细版（社交平台）</button>
+  </div>
   <video id="v" src="assets/film-v3-preview.mp4" poster="assets/film-v3-preview-poster.jpg" controls autoplay muted playsinline></video>
   <p>点播放器上的音量图标即可听旁白 + 配乐 + 音效</p>
 </div>
 <script>
-  var v = document.getElementById('v');
-  v.addEventListener('click', function(){ if (v.paused) v.play(); else v.pause(); });
+  var V = {
+    v3: {src:'assets/film-v3-preview.mp4', poster:'assets/film-v3-preview-poster.jpg', title:'PMA 短片 v3 · 62 秒 · 定位 → 怎么用 → 特点'},
+    v4: {src:'assets/film-v4-preview.mp4', poster:'assets/film-v4-preview-poster.jpg', title:'PMA 详细版 v4 · 3 分钟 · 原理 + 对比'}
+  };
+  var v = document.getElementById('v'), title = document.getElementById('title');
+  document.querySelectorAll('.tabs button').forEach(function(b){
+    b.addEventListener('click', function(){
+      document.querySelectorAll('.tabs button').forEach(function(x){x.classList.toggle('on', x===b);});
+      var d = V[b.dataset.k];
+      v.src = d.src; v.poster = d.poster; title.textContent = d.title;
+      v.load(); v.muted = true; v.play().catch(function(){});
+    });
+  });
 </script>
 </body></html>
